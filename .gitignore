@@ -1,0 +1,137 @@
+# =========================
+
+# OS
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# IDE / Editors
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+logs/
+
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# Python Build
+
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Testing
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Machine Learning Models
+
+# =========================
+
+*.h5
+*.pth
+*.joblib
+*.pkl
+
+# =========================
+
+# Node / Frontend
+
+# =========================
+
+node_modules/
+.npm/
+.yarn/
+yarn-error.log
+
+# Next.js / Build
+
+.next/
+out/
+dist/
+
+# =========================
+
+# Smart Contracts (Hardhat)
+
+# =========================
+
+artifacts/
+cache/
+coverage/
+
+# =========================
+
+# Rust / Stellar
+
+# =========================
+
+target/
+**/target/
+
+# =========================
+
+# Databases
+
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+
+# Deployment
+
+# =========================
+
+.vercel/

@@ -1,0 +1,67 @@
+{
+  "model_name": "xgb_veririsk_v1",
+  "sha256": "3038e2a570985ca21bcbc904df78f797bc7068d5fe2dad4bf48ef72801a0e115",
+  "ipfs_cid": "Qm...",
+  "train_date": "2025-12-31T08:56:03.995919",
+  "metrics": {
+    "auc": 1.0,
+    "n_train": 334,
+    "n_test": 84,
+    "feature_importance": [
+      {
+        "feature": "tvl",
+        "importance": 0.43150410056114197
+      },
+      {
+        "feature": "reserve0",
+        "importance": 0.4294198453426361
+      },
+      {
+        "feature": "reserve1",
+        "importance": 0.12554232776165009
+      },
+      {
+        "feature": "volatility_24h",
+        "importance": 0.013376083225011826
+      },
+      {
+        "feature": "reserve_imbalance",
+        "importance": 0.00015766796423122287
+      },
+      {
+        "feature": "volume_24h",
+        "importance": 0.0
+      },
+      {
+        "feature": "tvl_pct_change_1h",
+        "importance": 0.0
+      },
+      {
+        "feature": "volume_tvl_ratio",
+        "importance": 0.0
+      },
+      {
+        "feature": "leverage_ratio",
+        "importance": 0.0
+      }
+    ]
+  },
+  "feature_names": [
+    "tvl",
+    "reserve0",
+    "reserve1",
+    "volume_24h",
+    "tvl_pct_change_1h",
+    "reserve_imbalance",
+    "volume_tvl_ratio",
+    "volatility_24h",
+    "leverage_ratio"
+  ],
+  "model_type": "XGBClassifier",
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "model_name": "xgb_veririsk_v2_predictive",
+  "model_version": "v2.0",
+  "model_type": "XGBClassifier",
+  "prediction_task": "binary_classification",
+  "prediction_target": "TVL crash >20% in next 24 hours",
+  "prediction_horizon": "24 hours",
+  "secondary_target": "TVL crash >10% in next 6 hours",
+  "sha256": "e7b8949ddf04c27ca8440270ceba425bc75b7f8ab5fef791ac4a10dcb430dd11",
+  "ipfs_cid": "Qm...",
+  "train_date": "2026-04-22T21:14:35.701112",
+  "metrics": {
+    "roc_auc": 0.8795195044366315,
+    "precision": 0.8913043478260869,
+    "recall": 0.49696969696969695,
+    "f1_score": 0.6381322957198443,
+    "confusion_matrix": [
+      [
+        3610,
+        10
+      ],
+      [
+        83,
+        82
+      ]
+    ],
+    "n_train": 15070,
+    "n_test": 3785,
+    "train_crash_rate": 0.015195753151957531,
+    "test_crash_rate": 0.043593130779392336,
+    "scale_pos_weight": 64.80786026200873
+  },
+  "feature_names": [
+    "tvl_change_6h",
+    "tvl_change_24h",
+    "tvl_acceleration",
+    "volume_spike_ratio",
+    "reserve_imbalance",
+    "reserve_imbalance_rate",
+    "volatility_6h",
+    "volatility_24h",
+    "volatility_ratio",
+    "early_warning_score"
+  ],
+  "feature_importance": [
+    {
+      "feature": "reserve_imbalance",
+      "importance": 0.3430447578430176
+    },
+    {
+      "feature": "early_warning_score",
+      "importance": 0.157902330160141
+    },
+    {
+      "feature": "volatility_24h",
+      "importance": 0.1252899020910263
+    },
+    {
+      "feature": "tvl_change_6h",
+      "importance": 0.07154995948076248
+    },
+    {
+      "feature": "tvl_change_24h",
+      "importance": 0.06226582080125809
+    },
+    {
+      "feature": "volume_spike_ratio",
+      "importance": 0.0533234179019928
+    },
+    {
+      "feature": "tvl_acceleration",
+      "importance": 0.050120674073696136
+    },
+    {
+      "feature": "volatility_6h",
+      "importance": 0.049444641917943954
+    },
+    {
+      "feature": "volatility_ratio",
+      "importance": 0.049054279923439026
+    },
+    {
+      "feature": "reserve_imbalance_rate",
+      "importance": 0.03800421953201294
+    }
+  ],
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "scale_pos_weight": 64.80786026200873
+  },
+  "design_notes": {
+    "label_type": "forward_looking",
+    "train_test_split": "time_based_no_shuffle",
+    "data_leakage_prevention": "features use only past data, labels use only future data"
+  }
+}

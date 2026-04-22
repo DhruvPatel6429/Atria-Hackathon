@@ -1,0 +1,9 @@
+{
+  "network": "sepolia",
+  "deployer": "0xC37477946DcB40CE5EAb83f2a39b2F7a74E96FF8",
+  "contracts": {
+    "VeriRiskOracle": "0x881469c77ba5542E1B9C2aAeceaa521639Ec11A2",
+    "ConsumerDemo": "0xE3C45AEA198aF9fa5564dfb45507e5A4Ed65500F"
+  },
+  "timestamp": "2026-04-19T12:43:39.709Z"
+}

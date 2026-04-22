@@ -1,0 +1,11 @@
+﻿{
+    "network":  "stellar-testnet",
+    "oracle_contract_id":  {
+
+                           },
+    "consumer_contract_id":  {
+
+                             },
+    "deployer_identity":  "veririsk-signer",
+    "deployed_at":  "2026-04-22T17:55:23Z"
+}
